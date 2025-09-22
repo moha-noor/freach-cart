@@ -74,7 +74,7 @@ else{
     return null;
 }
 }
-export async function changecount (id:string , count : Number) {
+export async function changecount (id:string , count : number) {
     
 const token = await  Getyourstoken()
 const response = await fetch(`https://ecommerce.routemisr.com/api/v1/cart/${id}`,

@@ -5,7 +5,7 @@ import { changecount } from './Cartaction'
 import { toast } from 'sonner'
 import { cartcont } from '../_Components/MysessionProvider/Cartcontext'
 
-export default function Btncount({isIncremnt = false ,id , newcount} :{isIncremnt? :Boolean ,id:string , newcount: number}) {
+export default function Btncount({isIncremnt = false ,id , newcount} :{isIncremnt? :boolean ,id:string , newcount: number}) {
 
 
 const {updatecartcon}  = useContext(cartcont)
